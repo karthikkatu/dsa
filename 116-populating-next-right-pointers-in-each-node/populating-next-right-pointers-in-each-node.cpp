@@ -24,7 +24,7 @@ public:
         q.push(root);
         q.push(NULL);
 
-        while(q.empty()==false && q.front()!=NULL) {
+        while(q.empty()==false) {
             
             int n = q.size();
             // cout<<"SIze: "<<n<<endl;
